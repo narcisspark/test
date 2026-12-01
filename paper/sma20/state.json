@@ -2,9 +2,9 @@
   "strategy": "SMA(20) daily trend filter",
   "cost_per_side": 0.0015,
   "start_date": "2026-11-17",
-  "last_date": "2026-11-29",
+  "last_date": "2026-11-30",
   "equity": 10000000.0,
-  "bench_equity": 9418422.444056766,
+  "bench_equity": 9450036.042623011,
   "peak": 10000000.0,
   "mdd": 0.0,
   "bench_peak": 10000000.0,
@@ -14,7 +14,7 @@
     "KRW-ETH": 0.0,
     "KRW-XRP": 0.0,
     "KRW-ADA": 0.0,
-    "KRW-DOGE": 0.0,
+    "KRW-DOGE": 1.0,
     "KRW-SOL": 0.0,
     "KRW-LINK": 0.0,
     "KRW-ETC": 0.0
@@ -39,5 +39,10 @@
     "KRW-LINK": true,
     "KRW-ETC": true
   },
-  "invested_days": 0
+  "invested_days": 0,
+  "first_entry": {
+    "date": "2026-11-30",
+    "equity": 10000000.0,
+    "bench": 9450036.042623011
+  }
 }
